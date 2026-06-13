@@ -6,6 +6,7 @@
     <Nullable>enable</Nullable>
     <RootNamespace>ResultPattern</RootNamespace>
     <AssemblyName>ResultPattern</AssemblyName>
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
   </PropertyGroup>
 
 </Project>
